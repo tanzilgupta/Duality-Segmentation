@@ -1,0 +1,9 @@
+metric,value
+test_miou,0.532628
+test_accuracy,0.762691
+class_0_iou,0.145976
+class_1_iou,0.432419
+class_2_iou,0.000000
+class_3_iou,0.447473
+class_4_iou,0.667320
+class_5_iou,0.969951
