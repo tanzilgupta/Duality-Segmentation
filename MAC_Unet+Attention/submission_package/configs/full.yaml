@@ -1,0 +1,47 @@
+experiment_name: full_attention_unet
+
+data:
+  train_dir: /Users/harshsingh/Downloads/Offroad_Segmentation_Training_Dataset/train
+  val_dir: /Users/harshsingh/Downloads/Offroad_Segmentation_Training_Dataset/val
+  test_dir: /Users/harshsingh/Downloads/Offroad_Segmentation_testImages
+  train_limit: null
+  val_limit: null
+  image_size: [320, 544]
+  num_workers: 4
+  use_weighted_sampler: true
+
+model:
+  arch: unet
+  encoder_name: timm-efficientnet-b3
+  encoder_weights: imagenet
+  decoder_attention_type: scse
+  in_channels: 3
+  classes: 10
+  allow_untrained_fallback: true
+
+training:
+  epochs: 20
+  batch_size: 2
+  grad_accum_steps: 4
+  lr: 0.0003
+  weight_decay: 0.0001
+  freeze_encoder_epochs: 1
+  grad_clip_norm: 1.0
+  label_smoothing: 0.01
+  early_stopping_patience: 6
+
+loss:
+  ce_weight: 1.0
+  dice_weight: 0.9
+  focal_weight: 0.35
+  use_class_weights: true
+  class_weight_power: 0.4
+
+system:
+  seed: 42
+  device: auto
+  prefer_mps: true
+  channels_last: true
+
+output:
+  root_dir: /Users/harshsingh/Desktop/Duality AI Seg Mod/runs

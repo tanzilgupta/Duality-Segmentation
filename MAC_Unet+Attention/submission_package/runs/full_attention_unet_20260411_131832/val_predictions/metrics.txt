@@ -1,0 +1,16 @@
+Evaluation Metrics
+================================
+Mean IoU: 0.6140
+Pixel Accuracy: 0.8662
+
+Per-class IoU:
+- Trees: 0.8784
+- Lush Bushes: 0.6688
+- Dry Grass: 0.6879
+- Dry Bushes: 0.4589
+- Ground Clutter: 0.3383
+- Flowers: 0.6229
+- Logs: 0.4278
+- Rocks: 0.3930
+- Landscape: 0.6761
+- Sky: 0.9880

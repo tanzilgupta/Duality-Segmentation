@@ -1,0 +1,17 @@
+name: unetatt-hackathon
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - numpy
+      - pillow
+      - pyyaml
+      - tqdm
+      - matplotlib
+      - opencv-python-headless
+      - albumentations
+      - segmentation-models-pytorch
